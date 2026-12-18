@@ -1,0 +1,78 @@
+{
+  "noise15": {
+    "gaussian": {
+      "std": 0.7
+    },
+    "bilateral": {
+      "sigma_color": 0.2,
+      "sigma_space": 1
+    },
+    "nlm": {
+      "h": 0.6
+    }
+  },
+  "noise25": {
+    "gaussian": {
+      "std": 0.9
+    },
+    "bilateral": {
+      "sigma_color": 0.2,
+      "sigma_space": 2
+    },
+    "nlm": {
+      "h": 0.6
+    }
+  },
+  "noise50": {
+    "gaussian": {
+      "std": 1.6
+    },
+    "bilateral": {
+      "sigma_color": 0.6,
+      "sigma_space": 3
+    },
+    "nlm": {
+      "h": 0.4
+    }
+  },
+  "blur1": {
+    "gaussian": {
+      "std": 0.3
+    },
+    "wiener": {
+      "K": 0.021544346900318822
+    }
+  },
+  "blur2": {
+    "gaussian": {
+      "std": 0.5
+    },
+    "wiener": {
+      "K": 0.006812920690579608
+    }
+  },
+  "blur3": {
+    "gaussian": {
+      "std": 0.5
+    },
+    "wiener": {
+      "K": 0.0031622776601683794
+    }
+  },
+  "blur2_noise15": {
+    "gaussian": {
+      "std": 0.9
+    },
+    "wiener": {
+      "K": 0.046415888336127774
+    }
+  },
+  "blur2_noise25": {
+    "gaussian": {
+      "std": 1.2
+    },
+    "wiener": {
+      "K": 0.06812920690579609
+    }
+  }
+}
