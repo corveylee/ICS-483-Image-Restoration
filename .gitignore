@@ -1,8 +1,11 @@
+*
 .venv
 weights
-data
+data_used
 external
 README.md
 upload
 project.zip
 results/outputs
+reportbuild
+src/npy_to_jpg.py
